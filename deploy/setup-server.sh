@@ -14,7 +14,8 @@ fi
 echo "Node: $(node -v) | npm: $(npm -v)"
 
 echo "=== [2/7] نصب وابستگی‌ها ==="
-npm install --no-audit --no-fund
+command -v pnpm >/dev/null || npm install -g pnpm@12
+pnpm install --frozen-lockfile
 
 echo "=== [3/7] بررسی .env ==="
 if [ ! -f .env ]; then

@@ -75,7 +75,7 @@ nano .env
 #   PORT=8083
 
 # 3) نصب وابستگی‌ها + بیلد
-npm install
+pnpm install
 bash scripts/build-live.sh        # بیلد Next.js → live/
 node scripts/verify-build.js      # صحت‌سنجی خروجی
 
@@ -111,7 +111,7 @@ systemctl reload nginx
 ```bash
 cd /var/www/badaneplus.com
 git pull
-npm install
+pnpm install
 bash scripts/build-live.sh
 pm2 restart badaneplus
 ```
